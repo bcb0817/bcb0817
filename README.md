@@ -1,0 +1,28 @@
+
+# Takashi Sekimoto — 株式会社TAKA 代表
+
+金融ITの業務知識と、AIエージェントの設計・実装・運用を、ひとつの現場でつなぐ仕事をしています。
+
+- 前職：Finastra Japan — Senior Account Executive（Loan IQ／法人融資・銀行向け基幹システム）
+- それ以前：Kroll（営業リーダーシップ）、S&P Global 関連、双日（化学品輸出入）
+- 現在：株式会社TAKA 代表取締役。AIエージェントの設計・実装と、自社プロダクトの開発・運営
+
+## Products — 設計から運用まで
+
+| プロダクト | 概要 | 技術スタック | 実物 |
+|---|---|---|---|
+| **Agent SFA** | 営業の入力作業をAIエージェントが代行するSFA。画面操作ベースの連携で、APIが閉じた既存SFAにも書き戻し可能 | Webアプリ／AIエージェント連携／freee API連携 | デモ環境あり（面談時に提示）※ソース非公開（開発中製品） |
+| **入札公告ナビ** | 官公庁の入札公告を自動収集し、日次で更新する情報サービス | データ収集基盤／Cloudflare | [nyusatsunavi.com](https://nyusatsunavi.com/) |
+| **Wisdom Voice**（受託） | LINE Mini App の開発基盤と運営支援。AIエージェントによる日次運用レポートと稼働監視まで含む | TypeScript／LINE Mini App／Supabase／Vercel | [wisdom-radiance-miniapp](https://github.com/bcb0817/wisdom-radiance-miniapp) ／ [事例紹介](https://sekitaka.com/) |
+| **SNS自動運用Bot群** | X の情報収集・投稿を自動化するBot群。複数アカウントを定常運用 | Python／X API | [finance-narrative](https://github.com/bcb0817/finance-narrative) ／ [politics-narrative](https://github.com/bcb0817/politics-narrative) |
+| **消費者向けWebサービス** | 企画・課金・コンテンツ運用まで含む自社Webサービスを運営中 | Webアプリ／決済連携 | 運営中（詳細は面談時に提示） |
+
+## Approach
+
+- **仕事はAIへ。判断は人間へ。** 要件定義・設計・検証・検収を人間が担い、実装と定型実行をAIエージェントに委任する体制を、自社で実運用しています
+- 成果は「動いている実物」で示します：稼働中サービス、公開リポジトリ、運用の実測データ
+- 金融機関向けシステムの業務知識（法人融資プロセス、Loan IQ）が土台にあります
+
+## Contact
+
+株式会社TAKA — [sekitaka.com](https://sekitaka.com/) ／ taka@sekitaka.com
