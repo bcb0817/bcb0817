@@ -18,6 +18,7 @@
 | **Website SaaS / LP SaaS** | 中小企業向けWebサイト・LPの制作サービス。導線設計から制作・公開・検証まで | Cloudflare Pages／HTML・CSS／STUDIO | [Showcase](https://sekitaka.com/showcase/) ／ [サンプルLP](https://sample.sekitaka.com/s/b7x2k5/) |
 | **消費者向けWebサービス** | 企画・課金・コンテンツ運用まで含む自社Webサービスを運営中 | Webアプリ／決済連携 | 運営中（詳細は面談時に提示） |
 | **占いサービス向けWebプラットフォーム** | 占いサービスのWebサイト構築・LINEミニアプリ開発・決済連携・運営を自社で実施。SNS運用基盤まで含む | TypeScript／LINE Mini App／Supabase／決済API連携 | 運営中（詳細は面談時に提示） |
+| **金融市場データ収集・分析基盤** | 金融市場データの収集・分析からコンテンツ生成までを自動化する基盤を自社開発・運営 | Python／X API／各種LLM | [market-narrative](https://github.com/bcb0817/market-narrative) |
 
 ## Approach
 
