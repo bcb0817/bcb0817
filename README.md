@@ -19,6 +19,7 @@
 | **消費者向けWebサービス** | 企画・課金・コンテンツ運用まで含む自社Webサービスを運営中 | Webアプリ／決済連携 | 運営中（詳細は面談時に提示） |
 | **占いサービス向けWebプラットフォーム** | 占いサービスのWebサイト構築・LINEミニアプリ開発・決済連携・運営を自社で実施。SNS運用基盤まで含む | TypeScript／LINE Mini App／Supabase／決済API連携 | 運営中（詳細は面談時に提示） |
 | **金融市場データ収集・分析基盤** | 金融市場データの収集・分析からコンテンツ生成までを自動化する基盤を自社開発・運営 | Python／X API／各種LLM | [market-narrative](https://github.com/bcb0817/market-narrative) |
+| **AIリサーチレポート生成SaaS** | AIエージェントが情報収集・分析・レポート生成を行うSaaSを開発中。LP・計測基盤・課金導線まで実装 | TypeScript／各種LLM・AIエージェント基盤／決済API連携 | 開発中（詳細は面談時に提示） |
 
 ## Approach
 
