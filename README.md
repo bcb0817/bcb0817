@@ -17,6 +17,7 @@
 | **SNS自動運用Bot群** | X の情報収集・投稿を自動化するBot群。複数アカウントを定常運用 | Python／X API | [market-narrative](https://github.com/bcb0817/market-narrative) ／ [politics-narrative](https://github.com/bcb0817/politics-narrative) |
 | **Website SaaS / LP SaaS** | 中小企業向けWebサイト・LPの制作サービス。導線設計から制作・公開・検証まで | Cloudflare Pages／HTML・CSS／STUDIO | [Showcase](https://sekitaka.com/showcase/) ／ [サンプルLP](https://sample.sekitaka.com/s/b7x2k5/) |
 | **消費者向けWebサービス** | 企画・課金・コンテンツ運用まで含む自社Webサービスを運営中 | Webアプリ／決済連携 | 運営中（詳細は面談時に提示） |
+| **占いサービス向けWebプラットフォーム** | 占いサービスのWebサイト構築・LINEミニアプリ開発・決済連携・運営を自社で実施。SNS運用基盤まで含む | TypeScript／LINE Mini App／Supabase／決済API連携 | 運営中（詳細は面談時に提示） |
 
 ## Approach
 
